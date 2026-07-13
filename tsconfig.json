@@ -1,16 +1,20 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    "strict": true,
+    "target": "ES2022",                          /* I-compile ang TS sa modernong JavaScript */
+    "module": "NodeNext",                        /* Karaniwang module system para sa Node.js/Express */
+    "moduleResolution": "nodenext",                  /* Paano hahanapin ng TS ang mga packages sa node_modules */
+    "esModuleInterop": true,                     /* Pinapayagan ang 'import express from "express"' */
+    "forceConsistentCasingInFileNames": true,    /* Masusing pagsuri sa case-sensitivity ng file names */
+    "strict": true,                              /* I-enable ang lahat ng strict type-checking options */
+    "skipLibCheck": true,
     "paths": {
-      "@/*": [
-        "./*"
-      ]
+      "@/*": ["./*"]
     }
   },
   "include": [
-    "**/*.ts",
-    "**/*.tsx",
+    "*/.ts",
+    "*/.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
   ]
